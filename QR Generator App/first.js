@@ -20,19 +20,6 @@ generate.addEventListener("click", () => {
         return;
     }
 
-    // Validate the URL
-    try {
-        const url = new URL(text);
-
-        if (url.protocol !== "http:" &&
-            url.protocol !== "https:") {
-            throw new Error("Invalid URL");
-        }
-    } catch {
-        alert("Please enter a valid URL starting with https:// or http://");
-        return;
-    }
-
     currentQRData = text;
 
     loader.textContent = "Loading...";
